@@ -1,4 +1,3 @@
-# Divide and Remaster v3
 Divide and Remaster v3 is a multilingual rework of the Divide and Remaster v2 dataset by Pétermann et al.
 
 The major changes from DnR v2 are as follows:
