@@ -3,7 +3,7 @@
 DnR v3 variants are available via Zenodo. See below for links.
 
 | Variant | Variant Code | Links | |
-| -- | -- | -- | -- |
+| :-- | :-- | :-- | :-- |
 | Multilingual | multi | [train (coming soon)] | [[val, test, & metadata]](https://zenodo.org/records/12658755) |
 | English | eng | [train (coming soon)]  | [val, test, & metadata (coming soon)] |
 | German | deu | [train (coming soon)]  | [val, test, & metadata (coming soon)] |
