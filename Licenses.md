@@ -27,5 +27,5 @@ The constituent datasets are licensed as follows. License texts are also availab
 | Google Burmese TTS | [SLR 80](https://www.openslr.org/80/) | [CC BY-SA 4.0](https://creativecommons.org/licenses/by/4.0/) |
 | Google British Isles English TTS | [SLR 83](https://www.openslr.org/83/) | [CC BY-SA 4.0](https://creativecommons.org/licenses/by/4.0/) |
 | Google Yoruba TTS | [SLR 86](https://www.openslr.org/86/) | [CC BY-SA 4.0](https://creativecommons.org/licenses/by/4.0/) |
-| AudioCité Corpus | [SLR 139](https://www.openslr.org/129/) | [Various, see dedicated page]() |
+| AudioCité Corpus | [SLR 139](https://www.openslr.org/129/) | [Various, see dedicated page](https://github.com/kwatcharasupat/divide-and-remaster-v3/wiki/Licenses-for-AudioCit%C3%A9-Corpus) |
 | HUI Audio Corpus German | [Link](https://opendata.iisys.de/dataset/hui-audio-corpus-german/) | [CC0](https://creativecommons.org/public-domain/cc0/) |
