@@ -28,5 +28,6 @@ The constituent datasets (or the subsets used for DnR v3) are licensed as follow
 | Google Yoruba TTS | [SLR 86](https://www.openslr.org/86/) | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) |
 | AudioCité Corpus | [SLR 139](https://www.openslr.org/129/) | [Various, see dedicated page](https://github.com/kwatcharasupat/divide-and-remaster-v3/wiki/Licenses-for-AudioCit%C3%A9-Corpus) |
 | HUI Audio Corpus German | [Link](https://opendata.iisys.de/dataset/hui-audio-corpus-german/) | [CC0](https://creativecommons.org/public-domain/cc0/) |
+| LaMIT | [Link](https://data.mendeley.com/datasets/sjwb9hymhn/2) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
 | Free Music Archive (FMA) | [Link](https://github.com/mdeff/fma) | [Various, see dedicated page](https://github.com/kwatcharasupat/divide-and-remaster-v3/wiki/Licenses-for-FMA) |
 | FSD50K | [Link](https://zenodo.org/records/4060432) | [CC0](https://creativecommons.org/public-domain/cc0/) & [CC-BY 3.0](https://creativecommons.org/licenses/by/3.0/) |
