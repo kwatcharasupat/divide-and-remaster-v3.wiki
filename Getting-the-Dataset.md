@@ -16,7 +16,7 @@ DnR v3 variants are available via Zenodo. See below for links.
 | Indo-Aryan | inc | N/A |  [test & metadata (coming soon)] |
 | Dravidian | dra |  N/A|  [test & metadata (coming soon)] |
 | Bantu | bnt |N/A |  [[test & metadata]](https://zenodo.org/records/12659569) |
-| Yoruba | yor |  N/A|  [test & metadata](https://zenodo.org/records/12659887) |
+| Yoruba | yor |  N/A|  [[test & metadata]](https://zenodo.org/records/12659887) |
 
 ## Extracting
 
