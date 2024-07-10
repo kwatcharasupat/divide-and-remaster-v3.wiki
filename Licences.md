@@ -2,30 +2,29 @@ Divide and Remaster version 3 is licensed under [Creative Commons Attribution-Sh
 
 The constituent datasets are licensed as follows. License texts are also available in the repository. 
 
-| Dataset | License |
-| :------ | :-------|
-| LibriSpeech (SLR 12) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
-| SLR 32 |  [CC BY-SA 4.0](https://creativecommons.org/licenses/by/4.0/) |
-| SLR 37 |  [CC BY-SA 4.0](https://creativecommons.org/licenses/by/4.0/) |
-| SLR 41 |  [CC BY-SA 4.0](https://creativecommons.org/licenses/by/4.0/) |
-| SLR 42 |  [CC BY-SA 4.0](https://creativecommons.org/licenses/by/4.0/) |
-| SLR 43 |  [CC BY-SA 4.0](https://creativecommons.org/licenses/by/4.0/) |
-| SLR 44 |  [CC BY-SA 4.0](https://creativecommons.org/licenses/by/4.0/) |
-| SLR 61 |  [CC BY-SA 4.0](https://creativecommons.org/licenses/by/4.0/) |
-| SLR 63 |  [CC BY-SA 4.0](https://creativecommons.org/licenses/by/4.0/) |
-| SLR 66 |  [CC BY-SA 4.0](https://creativecommons.org/licenses/by/4.0/) |
-| SLR 69 |  [CC BY-SA 4.0](https://creativecommons.org/licenses/by/4.0/) |
-| SLR 70 |  [CC BY-SA 4.0](https://creativecommons.org/licenses/by/4.0/) |
-| SLR 71 |  [CC BY-SA 4.0](https://creativecommons.org/licenses/by/4.0/) |
-| SLR 72 |  [CC BY-SA 4.0](https://creativecommons.org/licenses/by/4.0/) |
-| SLR 72 |  [CC BY-SA 4.0](https://creativecommons.org/licenses/by/4.0/) |
-| SLR 73 |  [CC BY-SA 4.0](https://creativecommons.org/licenses/by/4.0/) |
-| SLR 74 |  [CC BY-SA 4.0](https://creativecommons.org/licenses/by/4.0/) |
-| SLR 75 |  [CC BY-SA 4.0](https://creativecommons.org/licenses/by/4.0/) |
-| SLR 76 |  [CC BY-SA 4.0](https://creativecommons.org/licenses/by/4.0/) |
-| SLR 77 |  [CC BY-SA 4.0](https://creativecommons.org/licenses/by/4.0/) |
-| SLR 78 |  [CC BY-SA 4.0](https://creativecommons.org/licenses/by/4.0/) |
-| SLR 79 |  [CC BY-SA 4.0](https://creativecommons.org/licenses/by/4.0/) |
-| SLR 80 |  [CC BY-SA 4.0](https://creativecommons.org/licenses/by/4.0/) |
-| SLR 83 |  [CC BY-SA 4.0](https://creativecommons.org/licenses/by/4.0/) |
-| SLR 86 |  [CC BY-SA 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| Dataset | SLR / Link | License |
+| :------ | :-------|:-------|
+| LibriSpeech | [SLR 12](https://www.openslr.org/12/) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| Google South African TTS | [SLR 32](https://www.openslr.org/32/) | [CC BY-SA 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| Google Bengali TTS | [SLR 37](https://www.openslr.org/37/) | [CC BY-SA 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| Google Javanese TTS | [SLR 41](https://www.openslr.org/41/) | [CC BY-SA 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| Google Khmer TTS |[SLR 42](https://www.openslr.org/42/) | [CC BY-SA 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| Google Nepali TTS |[SLR 43](https://www.openslr.org/43/) | [CC BY-SA 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| Google Sundanese TTS |[SLR 44](https://www.openslr.org/44/) | [CC BY-SA 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| Google Malayalam TTS | [SLR 63](https://www.openslr.org/63/) | [CC BY-SA 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| Google Telugu TTS | [SLR 66](https://www.openslr.org/66/) | [CC BY-SA 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| Google Catalan TTS | [SLR 69](https://www.openslr.org/69/) | [CC BY-SA 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| Google Nigerian English TTS | [SLR 70](https://www.openslr.org/70/) | [CC BY-SA 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| Google Chilean Spanish TTS | [SLR 71](https://www.openslr.org/71/) | [CC BY-SA 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| Google Colombian Spanish TTS | [SLR 72](https://www.openslr.org/72/) | [CC BY-SA 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| Google Peruvian Spanish TTS | [SLR 73](https://www.openslr.org/73/) | [CC BY-SA 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| Google Puerto Rican Spanish TTS | [SLR 74](https://www.openslr.org/74/) | [CC BY-SA 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| Google Venezuelan Spanish TTS | [SLR 75](https://www.openslr.org/75/) | [CC BY-SA 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| Google Basque TTS | [SLR 76](https://www.openslr.org/76/) | [CC BY-SA 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| Google Galician TTS | [SLR 77](https://www.openslr.org/77/) | [CC BY-SA 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| Google Gujarati TTS | [SLR 78](https://www.openslr.org/78/) | [CC BY-SA 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| Google Kannada TTS | [SLR 79](https://www.openslr.org/79/) | [CC BY-SA 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| Google Burmese TTS | [SLR 80](https://www.openslr.org/80/) | [CC BY-SA 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| Google British Isles English TTS | [SLR 83](https://www.openslr.org/83/) | [CC BY-SA 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| Google Yoruba TTS | [SLR 86](https://www.openslr.org/86/) | [CC BY-SA 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| HUI Audio Corpus German | [Link](https://opendata.iisys.de/dataset/hui-audio-corpus-german/) | [CC0](https://creativecommons.org/public-domain/cc0/) |
