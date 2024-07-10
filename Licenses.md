@@ -1,6 +1,6 @@
 Divide and Remaster version 3 is licensed under [Creative Commons Attribution-ShareAlike 4.0 International](https://creativecommons.org/licenses/by-sa/4.0/). 
 
-The constituent datasets are licensed as follows. License texts are also available in the repository. 
+The constituent datasets (or the subsets used for DnR v3) are licensed as follows. License texts are also available in the repository. 
 
 | Dataset | SLR / Link | License |
 | :------ | :-------|:-------|
