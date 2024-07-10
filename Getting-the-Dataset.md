@@ -12,9 +12,9 @@ DnR v3 variants are available via Zenodo. See below for links.
 | Spanish | spa | [train (coming soon)]  | [[val, test, & metadata]](https://zenodo.org/records/12659840) |
 | Chinese | cmn |  [train (coming soon)] |  [val, test, & metadata (coming soon)]  |
 | Basque | eus |  N/A | [[test & metadata]](https://zenodo.org/records/12659875) |
-| Japanese | jpn |  N/A|  [test & metadata (coming soon)] |
-| Indo-Aryan | inc | N/A |  [test & metadata (coming soon)] |
-| Dravidian | dra |  N/A|  [test & metadata (coming soon)] |
+| Japanese | jpn |  N/A|  [[test & metadata]](https://zenodo.org/records/12702446) |
+| Indo-Aryan | inc | N/A |  [[test & metadata]](https://zenodo.org/records/12702448) |
+| Dravidian | dra |  N/A|  [[test & metadata]](https://zenodo.org/records/12659906) |
 | Bantu | bnt |N/A |  [[test & metadata]](https://zenodo.org/records/12659569) |
 | Yoruba | yor |  N/A|  [[test & metadata]](https://zenodo.org/records/12659887) |
 
