@@ -26,8 +26,12 @@ The constituent datasets (or the subsets used for DnR v3) are licensed as follow
 | Google Burmese TTS | [SLR 80](https://www.openslr.org/80/) | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) |
 | Google British Isles English TTS | [SLR 83](https://www.openslr.org/83/) | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) |
 | Google Yoruba TTS | [SLR 86](https://www.openslr.org/86/) | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) |
+| AISHELL-3 | [SLR 93](https://openslr.org/93/) | [Apache 2.0](https://www.apache.org/licenses/LICENSE-2.0) |
 | AudioCité Corpus | [SLR 139](https://www.openslr.org/129/) | [Various, see dedicated page](https://github.com/kwatcharasupat/divide-and-remaster-v3/wiki/Licenses-for-AudioCit%C3%A9-Corpus) |
 | Kazakh Speech Dataset | [SLR 140](https://www.openslr.org/140/) | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)|
+| Arabic Speech Corpus | [Link](https://en.arabicspeechcorpus.com/) | CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| JVNV | [Link](https://sites.google.com/site/shinnosuketakamichi/research-topics/jvnv_corpus) | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) |
+| PJS | [Link](https://sites.google.com/site/shinnosuketakamichi/research-topics/pjs_corpus) | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) |
 | HUI Audio Corpus German | [Link](https://opendata.iisys.de/dataset/hui-audio-corpus-german/) | [CC0](https://creativecommons.org/public-domain/cc0/) |
 | LaMIT | [Link](https://data.mendeley.com/datasets/sjwb9hymhn/2) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
 | Ukrainian TTS: Lada | [Link](https://github.com/egorsmkv/ukrainian-tts-datasets) | [Apache 2.0](https://www.apache.org/licenses/LICENSE-2.0) |
