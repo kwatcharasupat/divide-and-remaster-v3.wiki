@@ -38,5 +38,29 @@ The constituent datasets (or the subsets used for DnR v3) are licensed as follow
 | Ukrainian TTS: Oleksa | [Link](https://github.com/egorsmkv/ukrainian-tts-datasets) | [Apache 2.0](https://www.apache.org/licenses/LICENSE-2.0) |
 | Ukrainian TTS: Tetiana | [Link](https://github.com/egorsmkv/ukrainian-tts-datasets) | [Apache 2.0](https://www.apache.org/licenses/LICENSE-2.0) |
 | FSD50K | [Link](https://zenodo.org/records/4060432) | [CC0](https://creativecommons.org/publicdomain/zero/1.0/), [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/) |
-| Free Music Archive (FMA) | [Link](https://github.com/mdeff/fma) | [see dedicated page](https://github.com/kwatcharasupat/divide-and-remaster-v3/wiki/Licenses-for-FMA) |
+| Free Music Archive (FMA): 4838 tracks | [Link](https://github.com/mdeff/fma) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0) | 
+| Free Music Archive (FMA): 1455 tracks | [Link](https://github.com/mdeff/fma) | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | 
+| Free Music Archive (FMA): 1129 tracks | [Link](https://github.com/mdeff/fma) | [CC BY 3.0](https://creativecommons.org/licenses/by/3.0) | 
+| Free Music Archive (FMA): 922 tracks | [Link](https://github.com/mdeff/fma) | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) | 
+| Free Music Archive (FMA): 832 tracks | [Link](https://github.com/mdeff/fma) | [CC0](https://creativecommons.org/publicdomain/zero/1.0/) | 
+| Free Music Archive (FMA): 468 tracks | [Link](https://github.com/mdeff/fma) | [CC BY 3.0 US](https://creativecommons.org/licenses/by/3.0/us) | 
+| Free Music Archive (FMA): 204 tracks | [Link](https://github.com/mdeff/fma) | [PDM 1.0](https://creativecommons.org/publicdomain/mark/1.0/) | 
+| Free Music Archive (FMA): 189 tracks | [Link](https://github.com/mdeff/fma) | [CC BY-SA 3.0 US](https://creativecommons.org/licenses/by-sa/3.0/us) | 
+| Free Music Archive (FMA): 126 tracks | [Link](https://github.com/mdeff/fma) | [Public Domain](https://creativecommons.org/publicdomain/) | 
+| Free Music Archive (FMA): 92 tracks | [Link](https://github.com/mdeff/fma) | [CC BY 1.0 FI](https://creativecommons.org/licenses/by/1.0/fi) | 
+| Free Music Archive (FMA): 30 tracks | [Link](https://github.com/mdeff/fma) | [CC BY 3.0 NL](https://creativecommons.org/licenses/by/3.0/nl) | 
+| Free Music Archive (FMA): 27 tracks | [Link](https://github.com/mdeff/fma) | [CC BY-SA 2.0 UK](https://creativecommons.org/licenses/by-sa/2.0/uk) | 
+| Free Music Archive (FMA): 25 tracks | [Link](https://github.com/mdeff/fma) | [CC BY 2.0 FR](https://creativecommons.org/licenses/by/2.0/fr) | 
+| Free Music Archive (FMA): 21 tracks | [Link](https://github.com/mdeff/fma) | [CC BY-SA 2.0 FR](https://creativecommons.org/licenses/by-sa/2.0/fr) | 
+| Free Music Archive (FMA): 16 tracks | [Link](https://github.com/mdeff/fma) | [CC BY 3.0 FR](https://creativecommons.org/licenses/by/3.0/fr) | 
+| Free Music Archive (FMA): 15 tracks | [Link](https://github.com/mdeff/fma) | [Free Art License](https://artlibre.org/licence/lal/en/) | 
+| Free Music Archive (FMA): 11 tracks | [Link](https://github.com/mdeff/fma) | [CC BY-SA 3.0 NL](https://creativecommons.org/licenses/by-sa/3.0/nl) | 
+| Free Music Archive (FMA): 11 tracks | [Link](https://github.com/mdeff/fma) | [CC BY-SA 3.0 RO](https://creativecommons.org/licenses/by-sa/3.0/ro) | 
+| Free Music Archive (FMA): 7 tracks | [Link](https://github.com/mdeff/fma) | [CC BY-SA 2.5 PT](https://creativecommons.org/licenses/by-sa/2.5/pt) | 
+| Free Music Archive (FMA): 6 tracks | [Link](https://github.com/mdeff/fma) | [CC BY 2.0 UK](https://creativecommons.org/licenses/by/2.0/uk) | 
+| Free Music Archive (FMA): 5 tracks | [Link](https://github.com/mdeff/fma) | [CC BY-SA 3.0 DE](https://creativecommons.org/licenses/by-sa/3.0/de) | 
+| Free Music Archive (FMA): 5 tracks | [Link](https://github.com/mdeff/fma) | [Open Audio License](https://web.archive.org/web/20040602195332/http://www.eff.org/IP/Open_licenses/eff_oal.html) | 
+| Free Music Archive (FMA): 2 tracks | [Link](https://github.com/mdeff/fma) | [CC BY-SA 2.5 CA](https://creativecommons.org/licenses/by-sa/2.5/ca) | 
+| Free Music Archive (FMA): 1 tracks | [Link](https://github.com/mdeff/fma) | [CC BY 2.5 IT](https://creativecommons.org/licenses/by/2.5/it) | 
+| Free Music Archive (FMA): 1 tracks | [Link](https://github.com/mdeff/fma) | [CC BY 2.5 CA](https://creativecommons.org/licenses/by/2.5/ca) |
 | AudioCité Corpus | [SLR 139](https://www.openslr.org/129/) | [see dedicated page](https://github.com/kwatcharasupat/divide-and-remaster-v3/wiki/Licenses-for-AudioCit%C3%A9-Corpus) |
