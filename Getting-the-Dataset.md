@@ -28,23 +28,23 @@ DnR v3 variants are available via Zenodo (preferred) and a Netflix mirror. See b
 
 | Variant | Variant Code | Train Audio | Val Audio | Test Audio |  Metadata |
 | :-- | :-- | :-- | :-- | :-- |:-- |
-| Multilingual | multi | [[NFLX]](https://nflx-divideandremasterv3-public-dmz-prod-us-west-2.s3.us-west-2.amazonaws.com/dnr-v3-compressed/multi/dnr-v3-multi-audio.train.tar.gz) | TBA | TBA | TBA |
-| English | eng | [[NFLX]](https://nflx-divideandremasterv3-public-dmz-prod-us-west-2.s3.us-west-2.amazonaws.com/dnr-v3-compressed/eng/dnr-v3-eng-audio.train.tar.gz)  | TBA | TBA | TBA |
-| German | deu | TBA  | [[NFLX]](https://nflx-divideandremasterv3-public-dmz-prod-us-west-2.s3.us-west-2.amazonaws.com/dnr-v3-compressed/deu/dnr-v3-deu-audio.val.tar.gz) | TBA | TBA |
-| Faroese | fao | TBA  | TBA | TBA | TBA |
-| French | fra | [TBA | TBA | TBA | TBA |
-| Spanish | spa | [[NFLX]](https://nflx-divideandremasterv3-public-dmz-prod-us-west-2.s3.us-west-2.amazonaws.com/dnr-v3-compressed/spa/dnr-v3-spa-audio.train.tar.gz)  | TBA | TBA | TBA |
-| Chinese | cmn |  TBA |  TBA  | TBA | TBA |
+| Multilingual | multi | [[NFLX]](https://nflx-divideandremasterv3-public-dmz-prod-us-west-2.s3.us-west-2.amazonaws.com/dnr-v3-compressed/multi/dnr-v3-multi-audio.train.tar.gz) | TBA | TBA | [[NFLX]](https://nflx-divideandremasterv3-public-dmz-prod-us-west-2.s3.us-west-2.amazonaws.com/dnr-v3-compressed/multi/dnr-v3-multi-metadata.tar.gz) |
+| English | eng | [[NFLX]](https://nflx-divideandremasterv3-public-dmz-prod-us-west-2.s3.us-west-2.amazonaws.com/dnr-v3-compressed/eng/dnr-v3-eng-audio.train.tar.gz)  | TBA | TBA | [[NFLX]](https://nflx-divideandremasterv3-public-dmz-prod-us-west-2.s3.us-west-2.amazonaws.com/dnr-v3-compressed/eng/dnr-v3-eng-metadata.tar.gz) |
+| German | deu | TBA  | [[NFLX]](https://nflx-divideandremasterv3-public-dmz-prod-us-west-2.s3.us-west-2.amazonaws.com/dnr-v3-compressed/deu/dnr-v3-deu-audio.val.tar.gz) | TBA | [[NFLX]](https://nflx-divideandremasterv3-public-dmz-prod-us-west-2.s3.us-west-2.amazonaws.com/dnr-v3-compressed/deu/dnr-v3-deu-metadata.tar.gz) |
+| Faroese | fao | TBA  | TBA | TBA | [[NFLX]](https://nflx-divideandremasterv3-public-dmz-prod-us-west-2.s3.us-west-2.amazonaws.com/dnr-v3-compressed/fao/dnr-v3-fao-metadata.tar.gz)  |
+| French | fra | [TBA | TBA | TBA | [[NFLX]](https://nflx-divideandremasterv3-public-dmz-prod-us-west-2.s3.us-west-2.amazonaws.com/dnr-v3-compressed/fra/dnr-v3-fra-metadata.tar.gz)  |
+| Spanish | spa | [[NFLX]](https://nflx-divideandremasterv3-public-dmz-prod-us-west-2.s3.us-west-2.amazonaws.com/dnr-v3-compressed/spa/dnr-v3-spa-audio.train.tar.gz)  | TBA | TBA | [[NFLX]](https://nflx-divideandremasterv3-public-dmz-prod-us-west-2.s3.us-west-2.amazonaws.com/dnr-v3-compressed/spa/dnr-v3-spa-metadata.tar.gz)  |
+| Chinese | cmn |  TBA |  TBA  | TBA | [[NFLX]](https://nflx-divideandremasterv3-public-dmz-prod-us-west-2.s3.us-west-2.amazonaws.com/dnr-v3-compressed/cmn/dnr-v3-cmn-metadata.tar.gz)  |
 
 
-| Variant | Variant Code | Test Audio, and Metadata |
-| :-- | :-- | :-- | 
-| Basque | eus |  TBA  |
-| Japanese | jpn |   TBA  |
-| Indo-Aryan | inc |  TBA  |
-| Dravidian | dra |    TBA  |
-| Bantu | bnt |  [[AWS]](https://nflx-divideandremasterv3-public-dmz-prod-us-west-2.s3.us-west-2.amazonaws.com/dnr-v3-compressed/bnt/dnr-v3-bnt-audio.test.tar.gz)  |
-| Yoruba | yor |   TBA  |
+| Variant | Variant Code | Test Audio | Metadata |
+| :-- | :-- | :-- |  :-- | 
+| Basque | eus |  TBA  | [[NFLX]](https://nflx-divideandremasterv3-public-dmz-prod-us-west-2.s3.us-west-2.amazonaws.com/dnr-v3-compressed/eus/dnr-v3-eus-metadata.tar.gz) |
+| Japanese | jpn |   TBA  | [[NFLX]](https://nflx-divideandremasterv3-public-dmz-prod-us-west-2.s3.us-west-2.amazonaws.com/dnr-v3-compressed/jpn/dnr-v3-jpn-metadata.tar.gz) |
+| Indo-Aryan | inc |  TBA  | [[NFLX]](https://nflx-divideandremasterv3-public-dmz-prod-us-west-2.s3.us-west-2.amazonaws.com/dnr-v3-compressed/inc/dnr-v3-inc-metadata.tar.gz) |
+| Dravidian | dra |    TBA  | [[NFLX]](https://nflx-divideandremasterv3-public-dmz-prod-us-west-2.s3.us-west-2.amazonaws.com/dnr-v3-compressed/dra/dnr-v3-dra-metadata.tar.gz) |
+| Bantu | bnt |  [[NFLX]](https://nflx-divideandremasterv3-public-dmz-prod-us-west-2.s3.us-west-2.amazonaws.com/dnr-v3-compressed/bnt/dnr-v3-bnt-audio.test.tar.gz)  | [[NFLX]](https://nflx-divideandremasterv3-public-dmz-prod-us-west-2.s3.us-west-2.amazonaws.com/dnr-v3-compressed/bnt/dnr-v3-bnt-metadata.tar.gz) |
+| Yoruba | yor |   TBA  | [[NFLX]](https://nflx-divideandremasterv3-public-dmz-prod-us-west-2.s3.us-west-2.amazonaws.com/dnr-v3-compressed/yor/dnr-v3-yor-metadata.tar.gz) |
 
 
 ## Extracting
