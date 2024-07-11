@@ -21,8 +21,8 @@ DnR v3 variants are available via Zenodo (preferred) and a Netflix mirror. See b
 | Japanese | jpn |  [[Zenodo]](https://zenodo.org/records/12702446) |
 | Indo-Aryan | inc | [[Zenodo]](https://zenodo.org/records/12702448) |
 | Dravidian | dra |   [[Zenodo]](https://zenodo.org/records/12659906) |
-| Bantu | bnt |N/A |  [[Zenodo]](https://zenodo.org/records/12659569) |
-| Yoruba | yor |  N/A|  [[Zenodo]](https://zenodo.org/records/12659887) |
+| Bantu | bnt | [[Zenodo]](https://zenodo.org/records/12659569) |
+| Yoruba | yor |  [[Zenodo]](https://zenodo.org/records/12659887) |
 
 ### Netflix Mirror
 
@@ -39,12 +39,12 @@ DnR v3 variants are available via Zenodo (preferred) and a Netflix mirror. See b
 
 | Variant | Variant Code | Test Audio, and Metadata |
 | :-- | :-- | :-- | 
-| Basque | eus | [[Zenodo]](https://zenodo.org/records/12659875) |
-| Japanese | jpn |  [[Zenodo]](https://zenodo.org/records/12702446) |
-| Indo-Aryan | inc | [[Zenodo]](https://zenodo.org/records/12702448) |
-| Dravidian | dra |   [[Zenodo]](https://zenodo.org/records/12659906) |
-| Bantu | bnt |N/A |  [[Zenodo]](https://zenodo.org/records/12659569) |
-| Yoruba | yor |  N/A|  [[Zenodo]](https://zenodo.org/records/12659887) |
+| Basque | eus |  TBA  |
+| Japanese | jpn |   TBA  |
+| Indo-Aryan | inc |  TBA  |
+| Dravidian | dra |    TBA  |
+| Bantu | bnt |N/A |   TBA  |
+| Yoruba | yor |  N/A|   TBA  |
 
 
 ## Extracting
