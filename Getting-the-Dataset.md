@@ -43,8 +43,8 @@ DnR v3 variants are available via Zenodo (preferred) and a Netflix mirror. See b
 | Japanese | jpn |   TBA  |
 | Indo-Aryan | inc |  TBA  |
 | Dravidian | dra |    TBA  |
-| Bantu | bnt |N/A |   TBA  |
-| Yoruba | yor |  N/A|   TBA  |
+| Bantu | bnt |  TBA  |
+| Yoruba | yor |   TBA  |
 
 
 ## Extracting
