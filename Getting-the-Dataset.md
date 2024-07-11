@@ -4,7 +4,7 @@ DnR v3 variants are available via Zenodo (preferred) and a Netflix mirror. See b
 
 ### Zenodo (RECOMMENDED)
 
-| Variant | Variant Code | Train Audio | Val Audio, Test, Audio, and Metadata |
+| Variant | Variant Code | Train Audio | Val Audio, Test Audio, and Metadata |
 | :-- | :-- | :-- | :-- |
 | Multilingual | multi | TBA | [[Zenodo]](https://zenodo.org/records/12658755) |
 | English | eng | TBA  | TBA |
@@ -26,15 +26,15 @@ DnR v3 variants are available via Zenodo (preferred) and a Netflix mirror. See b
 
 ### Netflix Mirror
 
-| Variant | Variant Code | Train Audio | Val Audio, Test, Audio, and Metadata |
+| Variant | Variant Code | Train Audio | Val Audio | Test Audio |  Metadata |
 | :-- | :-- | :-- | :-- |
-| Multilingual | multi | [[AWS]](https://nflx-divideandremasterv3-public-dmz-prod-us-west-2.s3.us-west-2.amazonaws.com/dnr-v3-compressed/multi/dnr-v3-multi-audio.train.tar.gz) | TBA |
-| English | eng | TBA  | TBA |
-| German | deu | TBA  | TBA |
-| Faroese | fao | TBA  | TBA |
-| French | fra | TBA  | TBA |
-| Spanish | spa | TBA  | TBA |
-| Chinese | cmn |  TBA|  TBA  |
+| Multilingual | multi | [[NFLX]](https://nflx-divideandremasterv3-public-dmz-prod-us-west-2.s3.us-west-2.amazonaws.com/dnr-v3-compressed/multi/dnr-v3-multi-audio.train.tar.gz) | TBA | TBA | TBA |
+| English | eng | TBA  | TBA | TBA | TBA |
+| German | deu | TBA  | TBA | TBA | TBA |
+| Faroese | fao | TBA  | TBA | TBA | TBA |
+| French | fra | TBA  | TBA | TBA | TBA |
+| Spanish | spa | TBA  | TBA | TBA | TBA |
+| Chinese | cmn |  TBA |  [[NFLX]](https://nflx-divideandremasterv3-public-dmz-prod-us-west-2.s3.us-west-2.amazonaws.com/dnr-v3-compressed/cmn/dnr-v3-cmn-audio.val.tar.gz)  | TBA | TBA |
 
 
 | Variant | Variant Code | Test Audio, and Metadata |
@@ -43,7 +43,7 @@ DnR v3 variants are available via Zenodo (preferred) and a Netflix mirror. See b
 | Japanese | jpn |   TBA  |
 | Indo-Aryan | inc |  TBA  |
 | Dravidian | dra |    TBA  |
-| Bantu | bnt |  TBA  |
+| Bantu | bnt |  [[AWS]](https://nflx-divideandremasterv3-public-dmz-prod-us-west-2.s3.us-west-2.amazonaws.com/dnr-v3-compressed/bnt/dnr-v3-bnt-audio.test.tar.gz)  |
 | Yoruba | yor |   TBA  |
 
 
