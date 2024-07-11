@@ -7,12 +7,12 @@ DnR v3 variants are available via Zenodo (preferred) and a Netflix mirror. See b
 | Variant | Variant Code | Train Audio | Val Audio, Test Audio, and Metadata |
 | :-- | :-- | :-- | :-- |
 | Multilingual | multi | TBA | [[Zenodo]](https://zenodo.org/records/12658755) |
-| English | eng | TBA  | TBA |
-| German | deu | TBA  | TBA |
-| Faroese | fao | TBA  | TBA |
-| French | fra | TBA  | TBA |
+| English | eng | TBA  | [[Zenodo]](https://zenodo.org/records/12702476) |
+| German | deu | TBA  | [[Zenodo]](https://zenodo.org/records/12702478) |
+| Faroese | fao | TBA  | [[Zenodo]](https://zenodo.org/records/12702481) |
+| French | fra | TBA  | [[Zenodo]](https://zenodo.org/records/12707090) |
 | Spanish | spa | TBA  | [[Zenodo]](https://zenodo.org/records/12659840) |
-| Chinese | cmn |  TBA|  TBA  |
+| Chinese | cmn |  TBA|  [[Zenodo]](https://zenodo.org/records/12702468)  |
 
 
 | Variant | Variant Code | Test Audio, and Metadata |
