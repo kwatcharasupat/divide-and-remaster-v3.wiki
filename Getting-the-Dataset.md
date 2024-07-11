@@ -2,7 +2,7 @@
 
 DnR v3 variants are available via Zenodo (preferred) and a Netflix mirror. See below for links.
 
-### Zenodo
+### Zenodo (RECOMMENDED)
 
 | Variant | Variant Code | Train Audio | Val Audio, Test, Audio, and Metadata |
 | :-- | :-- | :-- | :-- |
