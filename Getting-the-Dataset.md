@@ -29,12 +29,12 @@ DnR v3 variants are available via Zenodo (preferred) and a Netflix mirror. See b
 | Variant | Variant Code | Train Audio | Val Audio | Test Audio |  Metadata |
 | :-- | :-- | :-- | :-- | :-- |:-- |
 | Multilingual | multi | [[NFLX]](https://nflx-divideandremasterv3-public-dmz-prod-us-west-2.s3.us-west-2.amazonaws.com/dnr-v3-compressed/multi/dnr-v3-multi-audio.train.tar.gz) | TBA | TBA | TBA |
-| English | eng | TBA  | TBA | TBA | TBA |
-| German | deu | TBA  | TBA | TBA | TBA |
+| English | eng | [[NFLX]](https://nflx-divideandremasterv3-public-dmz-prod-us-west-2.s3.us-west-2.amazonaws.com/dnr-v3-compressed/eng/dnr-v3-eng-audio.train.tar.gz)  | TBA | TBA | TBA |
+| German | deu | TBA  | [[NFLX]](https://nflx-divideandremasterv3-public-dmz-prod-us-west-2.s3.us-west-2.amazonaws.com/dnr-v3-compressed/deu/dnr-v3-deu-audio.val.tar.gz) | TBA | TBA |
 | Faroese | fao | TBA  | TBA | TBA | TBA |
-| French | fra | TBA  | TBA | TBA | TBA |
-| Spanish | spa | TBA  | TBA | TBA | TBA |
-| Chinese | cmn |  TBA |  [[NFLX]](https://nflx-divideandremasterv3-public-dmz-prod-us-west-2.s3.us-west-2.amazonaws.com/dnr-v3-compressed/cmn/dnr-v3-cmn-audio.val.tar.gz)  | TBA | TBA |
+| French | fra | [TBA | TBA | TBA | TBA |
+| Spanish | spa | [[NFLX]](https://nflx-divideandremasterv3-public-dmz-prod-us-west-2.s3.us-west-2.amazonaws.com/dnr-v3-compressed/spa/dnr-v3-spa-audio.train.tar.gz)  | TBA | TBA | TBA |
+| Chinese | cmn |  TBA |  TBA  | TBA | TBA |
 
 
 | Variant | Variant Code | Test Audio, and Metadata |
