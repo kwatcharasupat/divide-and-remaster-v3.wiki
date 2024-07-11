@@ -27,7 +27,7 @@ DnR v3 variants are available via Zenodo (preferred) and a Netflix mirror. See b
 ### Netflix Mirror
 
 | Variant | Variant Code | Train Audio | Val Audio | Test Audio |  Metadata |
-| :-- | :-- | :-- | :-- |
+| :-- | :-- | :-- | :-- | :-- |:-- |
 | Multilingual | multi | [[NFLX]](https://nflx-divideandremasterv3-public-dmz-prod-us-west-2.s3.us-west-2.amazonaws.com/dnr-v3-compressed/multi/dnr-v3-multi-audio.train.tar.gz) | TBA | TBA | TBA |
 | English | eng | TBA  | TBA | TBA | TBA |
 | German | deu | TBA  | TBA | TBA | TBA |
