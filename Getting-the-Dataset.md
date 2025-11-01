@@ -1,22 +1,38 @@
 ## Download Links
 
-DnR v3 variants are available via Zenodo (preferred) and a Netflix mirror. See below for links.
+DnR v3 variants are available via Huggingface, Zenodo and a Netflix mirror. See below for links.
 
-### Zenodo (RECOMMENDED)
+### HuggingFace
 
-| Variant | Variant Code | Train Audio | Val Audio, Test Audio, and Metadata |
+Note: only multi has training set on HF right now.
+
+| Variant | Variant Code | Link | 
+| :-- | :-- | :-- | :-- | 
+| Multilingual | multi | https://huggingface.co/datasets/kwatcharasupat/dnr-v3-multilingual |
+| English | eng | https://huggingface.co/datasets/kwatcharasupat/dnr-v3-eng |
+| German | deu | https://huggingface.co/datasets/kwatcharasupat/dnr-v3-deu |
+| Faroese | fao |https://huggingface.co/datasets/kwatcharasupat/dnr-v3-fao |
+| French | fra | https://huggingface.co/datasets/kwatcharasupat/dnr-v3-fra |
+| Spanish | spa | https://huggingface.co/datasets/kwatcharasupat/dnr-v3-spa |
+| Chinese | cmn | https://huggingface.co/datasets/kwatcharasupat/dnr-v3-cmn |
+| Basque | eus | https://huggingface.co/datasets/kwatcharasupat/dnr-v3-eus |
+| Japanese | jpn |  https://huggingface.co/datasets/kwatcharasupat/dnr-v3-jpn |
+| Indo-Aryan | inc | https://huggingface.co/datasets/kwatcharasupat/dnr-v3-inc |
+| Dravidian | dra |  https://huggingface.co/datasets/kwatcharasupat/dnr-v3-dra |
+| Bantu | bnt |  https://huggingface.co/datasets/kwatcharasupat/dnr-v3-bnt | 
+| Yoruba | yor | https://huggingface.co/datasets/kwatcharasupat/dnr-v3-yor | 
+
+### Zenodo (Val, Test, and Metadata only)
+
+| Variant | Variant Code | Val Audio, Test Audio, and Metadata |
 | :-- | :-- | :-- | :-- |
-| Multilingual | multi | TBA | [[Zenodo]](https://zenodo.org/records/12658755) |
-| English | eng | TBA  | [[Zenodo]](https://zenodo.org/records/12702476) |
-| German | deu | TBA  | [[Zenodo]](https://zenodo.org/records/12702478) |
-| Faroese | fao | TBA  | [[Zenodo]](https://zenodo.org/records/12702481) |
-| French | fra | TBA  | [[Zenodo]](https://zenodo.org/records/12707090) |
-| Spanish | spa | TBA  | [[Zenodo]](https://zenodo.org/records/12659840) |
-| Chinese | cmn |  TBA|  [[Zenodo]](https://zenodo.org/records/12702468)  |
-
-
-| Variant | Variant Code | Test Audio, and Metadata |
-| :-- | :-- | :-- | 
+| Multilingual | multi | [[Zenodo]](https://zenodo.org/records/12658755) |
+| English | eng | [[Zenodo]](https://zenodo.org/records/12702476) |
+| German | deu | [[Zenodo]](https://zenodo.org/records/12702478) |
+| Faroese | fao | [[Zenodo]](https://zenodo.org/records/12702481) |
+| French | fra | [[Zenodo]](https://zenodo.org/records/12707090) |
+| Spanish | spa |[[Zenodo]](https://zenodo.org/records/12659840) |
+| Chinese | cmn |  [[Zenodo]](https://zenodo.org/records/12702468)  |
 | Basque | eus | [[Zenodo]](https://zenodo.org/records/12659875) |
 | Japanese | jpn |  [[Zenodo]](https://zenodo.org/records/12702446) |
 | Indo-Aryan | inc | [[Zenodo]](https://zenodo.org/records/12702448) |
