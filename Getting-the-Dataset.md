@@ -25,7 +25,7 @@ Note: only multi has training set on HF right now.
 ### Zenodo (Val, Test, and Metadata only)
 
 | Variant | Variant Code | Val Audio, Test Audio, and Metadata |
-| :-- | :-- | :-- | :-- |
+| :-- | :-- | :-- | 
 | Multilingual | multi | [[Zenodo]](https://zenodo.org/records/12658755) |
 | English | eng | [[Zenodo]](https://zenodo.org/records/12702476) |
 | German | deu | [[Zenodo]](https://zenodo.org/records/12702478) |
