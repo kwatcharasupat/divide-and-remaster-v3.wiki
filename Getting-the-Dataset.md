@@ -8,7 +8,7 @@ Note: only multi has training set on HF right now.
 
 | Variant | Variant Code | Link | 
 | :-- | :-- | :-- |
-| Multilingual | multi | Use HF or NFLX |
+| Multilingual | multi | https://huggingface.co/datasets/kwatcharasupat/dnr-v3-multilingual |
 | English | eng | https://huggingface.co/datasets/kwatcharasupat/dnr-v3-eng |
 | German | deu | https://huggingface.co/datasets/kwatcharasupat/dnr-v3-deu |
 | Faroese | fao |https://huggingface.co/datasets/kwatcharasupat/dnr-v3-fao |
@@ -26,7 +26,7 @@ Note: only multi has training set on HF right now.
 
 | Variant | Variant Code | Val Audio, Test Audio, and Metadata |
 | :-- | :-- | :-- | 
-| Multilingual | multi | [[Zenodo]](https://zenodo.org/records/12658755) |
+| Multilingual | multi | Use HF or NFLX |
 | English | eng | [[Zenodo]](https://zenodo.org/records/12702476) |
 | German | deu | [[Zenodo]](https://zenodo.org/records/12702478) |
 | Faroese | fao | [[Zenodo]](https://zenodo.org/records/12702481) |
