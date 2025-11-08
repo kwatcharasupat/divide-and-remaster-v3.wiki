@@ -8,7 +8,7 @@ Note: only multi has training set on HF right now.
 
 | Variant | Variant Code | Link | 
 | :-- | :-- | :-- |
-| Multilingual | multi | https://huggingface.co/datasets/kwatcharasupat/dnr-v3-multilingual |
+| Multilingual | multi | Use HF or NFLX |
 | English | eng | https://huggingface.co/datasets/kwatcharasupat/dnr-v3-eng |
 | German | deu | https://huggingface.co/datasets/kwatcharasupat/dnr-v3-deu |
 | Faroese | fao |https://huggingface.co/datasets/kwatcharasupat/dnr-v3-fao |
